@@ -1,15 +1,61 @@
-# Code Debugger + Incident Fixer — Fix Any Bug Fast
+<div align="center">
 
-Debug any code and fix incidents fast with any AI. Root cause analysis, exact fix, simple explanation, tests, prevention plan and incident postmortem for Python, JavaScript, React, Node, Java, PHP and more in Claude Code, Cursor, Codex and Copilot.
+# 🐛 Code Debugger + Incident Fixer — Fix Any Bug Fast
 
-## How to use
+**Debug any code and fix incidents fast: root cause, exact fix, simple explanation, tests, prevention plan and incident postmortem for any stack.**
 
-This is an AI agent skill. Add `SKILL.md` to your AI agent / assistant setup (Claude Code, Cursor, Codex, Gemini, Copilot, or any model that supports skills/instructions), then ask for what you need in plain language.
+![Free AI Skill](https://img.shields.io/badge/Free-AI%20Skill-brightgreen)
+![Works With](https://img.shields.io/badge/Works%20With-Claude%20%7C%20GPT%20%7C%20Gemini%20%7C%20Cursor-blue)
+![Agensi](https://img.shields.io/badge/Also%20on-Agensi.io-purple)
+![License](https://img.shields.io/badge/License-Free%20to%20Use-orange)
 
-## Author
+</div>
 
-Created by MegaArtAiKing (@megaartaiking-cmd) — also available on Agensi.io.
+---
 
-## License
+## ✨ What This Skill Does
 
-Free to use. Attribution appreciated.
+Debug any code and fix incidents fast: root cause, exact fix, simple explanation, tests, prevention plan and incident postmortem for any stack.
+
+## 🚀 Features
+
+- ✅ Root cause analysis from logs and stack traces
+- ✅ Minimal safe fix with before/after code
+- ✅ Regression tests and verification checklist
+- ✅ Blameless incident postmortem template
+
+## 💬 Example Prompts
+
+- "Fix this React error"
+- "Why is my API returning 500?"
+- "Debug this Python traceback"
+- "Write a postmortem for this outage"
+
+## 🛠️ How To Use
+
+1. Download or copy [`SKILL.md`](./SKILL.md) from this repo.
+2. Add it to your AI agent or assistant setup — Claude Code, Cursor, Codex, Gemini, Copilot, or any model that supports skills/instructions.
+3. Ask in plain language using the example prompts above.
+4. Get a ready-to-use result, then iterate with follow-up prompts.
+
+## 👥 Who It's For
+
+Creators, freelancers, developers, marketers and business owners who want professional results from AI without writing complex prompts from scratch.
+
+## 🔗 More Free Skills by MegaArtAiKing
+
+- [Make Any AI Model 10x Smarter — Universal Brain Skill](https://github.com/megaartaiking-cmd/universal-ai-upgrade)
+- [Viral Faceless Shorts Machine — AI Video Prompt Director](https://github.com/megaartaiking-cmd/viral-faceless-shorts-machine)
+- [Awwwards Website Designer — Cinematic UI + SEO](https://github.com/megaartaiking-cmd/awwwards-website-designer)
+- [Digital Product Builder — Idea to Launch in One Skill](https://github.com/megaartaiking-cmd/digital-product-builder)
+- [Clone Website to Elementor + Tailwind — AI Builder](https://github.com/megaartaiking-cmd/clone-website-builder)
+
+---
+
+**Keywords:** debugging, bug-fix, incident-postmortem, python, javascript, react, nodejs, developer-tools, claude-code, cursor
+
+Created by **MegaArtAiKing** ([@megaartaiking-cmd](https://github.com/megaartaiking-cmd)) · Also available free on [Agensi.io](https://www.agensi.io)
+
+⭐ If this skill helps you, star the repo — it helps other creators find it.
+
+**License:** Free to use. Attribution appreciated.
