@@ -59,3 +59,18 @@ Created by **MegaArtAiKing** ([@megaartaiking-cmd](https://github.com/megaartaik
 ⭐ If this skill helps you, star the repo — it helps other creators find it.
 
 **License:** Free to use. Attribution appreciated.
+
+## What to Include in Your Prompt
+
+For the most useful root-cause analysis, include:
+
+- The full error message or stack trace
+- The relevant code snippet (not your whole project)
+- What you expected to happen vs. what actually happened
+- Your language/framework and version, e.g. Python 3.12 or React 18
+
+Example: "Debug this Python traceback: [paste traceback]. This function should return the user list, but it returns `None`."
+
+
+
+
